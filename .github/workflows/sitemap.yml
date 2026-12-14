@@ -21,7 +21,7 @@ jobs:
           echo '<?xml version="1.0" encoding="UTF-8"?>' > sitemap.xml
           echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' >> sitemap.xml
 
-          for file in $(find . -type f -name "*.html" -not -path "./.github/*"); do
+          for file in $(find . -type f -name "*.html" -not -path "./.github/*" -not -name "header.html" -not -name "footer.html" -not -name "404.html" -not -name "google53d5596a4189cef1.html"); do
             path=$(echo $file | sed 's|^\./||')
 
             if [ "$path" = "index.html" ]; then
