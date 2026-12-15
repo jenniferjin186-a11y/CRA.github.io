@@ -1,0 +1,61 @@
+name: Auto Inject GA4 Tracking Code
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inject-ga4:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Inject GA4 code into all HTML pages
+        run: |
+          python3 - <<'PYEOF'
+          import glob, io
+
+          GA_ID = "G-NTPP7BQ5KL"
+          MARKER = "gtag/js?id=" + GA_ID
+          SNIPPET = (
+              "<!-- Google tag (gtag.js) -->\n"
+              '<script async src="https://www.googletagmanager.com/gtag/js?id=' + GA_ID + '"></script>\n'
+              "<script>\n"
+              "  window.dataLayer = window.dataLayer || [];\n"
+              "  function gtag(){dataLayer.push(arguments);}\n"
+              "  gtag('js', new Date());\n"
+              "  gtag('config', '" + GA_ID + "');\n"
+              "</script>\n"
+          )
+
+          changed = []
+          for path in sorted(glob.glob("*.html")):
+              with io.open(path, "r", encoding="utf-8") as f:
+                  text = f.read()
+              if MARKER in text:
+                  continue
+              if "</head>" not in text:
+                  continue
+              new = text.replace("</head>", SNIPPET + "</head>", 1)
+              with io.open(path, "w", encoding="utf-8", newline="") as f:
+                  f.write(new)
+              changed.append(path)
+
+          print("Injected GA4 into", len(changed), "page(s)")
+          for p in changed:
+              print("  -", p)
+          PYEOF
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "auto: inject GA4 tracking code" || echo "No changes to commit"
+          git push
