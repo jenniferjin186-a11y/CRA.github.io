@@ -64,7 +64,41 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 });
-</script><script type="application/ld+json" data-schema="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.cra-eng.com/"},{"@type":"ListItem","position":2,"name":"Start a Project","item":"https://www.cra-eng.com/start-a-project.html"}]}</script></head><body class="core-page hero-start-project"><div id="header"></div><main class="page-shell">
+</script><script type="application/ld+json" data-schema="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.cra-eng.com/"},{"@type":"ListItem","position":2,"name":"Start a Project","item":"https://www.cra-eng.com/start-a-project.html"}]}</script>
+<style>
+/* Form submission status - high visibility */
+.project-form[data-submission-status="success"] .form-note{
+  padding:1rem 1.15rem;
+  border:1px solid #2b8a5a;
+  border-left:5px solid #2b8a5a;
+  border-radius:10px;
+  background:#eef8f2;
+  color:#1a5c3c;
+  font-size:.98rem;
+  font-weight:600;
+  line-height:1.65;
+}
+.project-form[data-submission-status="success"] .form-note::before{
+  content:"\2713  ";
+  font-weight:700;
+}
+.project-form[data-submission-status="error"] .form-note{
+  padding:1rem 1.15rem;
+  border:1px solid #d9483b;
+  border-left:5px solid #d9483b;
+  border-radius:10px;
+  background:#fff2f0;
+  color:#9c2b20;
+  font-size:.98rem;
+  font-weight:600;
+  line-height:1.65;
+}
+.project-form[data-submission-status="error"] .form-note::before{
+  content:"\2717  ";
+  font-weight:700;
+}
+</style>
+</head><body class="core-page hero-start-project"><div id="header"></div><main class="page-shell">
 <section class="core-hero" aria-labelledby="page-heading"><div class="container"><p class="eyebrow">Start a project</p><h1 id="page-heading">Discuss a China-Side Component or Supplier Challenge</h1><p>Share enough context for CRA-ENG to understand the application, current stage, execution risk, and practical next step. Initial discussions can be confidential.</p></div></section>
 <section class="core-section core-section--soft" aria-labelledby="inquiry-heading"><div class="container"><header class="core-heading"><p class="eyebrow">Project inquiry</p><h2 id="inquiry-heading">Start With the Information You Have</h2><p>A drawing package is not required for the first discussion. A component description, supplier quotation, physical sample, prototype issue, quality finding, or repeat-supply problem can provide a useful starting point.</p></header><div class="project-layout"><div class="project-intro"><h3>Useful context to include</h3><ul><li>Your company and the product or equipment you build</li><li>The component, assembly, or supplier challenge</li><li>Current development or production stage</li><li>Available drawings, samples, or inspection evidence</li><li>Expected annual or batch volume, if known</li><li>Required decision or delivery timeline</li></ul><p><strong>Prefer email?</strong><br><a href="mailto:info@cra-eng.com">info@cra-eng.com</a></p><p>CRA-ENG can review an NDA before detailed drawings, supplier information, or confidential program materials are shared.</p></div>
 <form class="project-form" method="post" data-project-form data-submission-status="not-connected"><div class="form-field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></div><div class="form-field"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization" required></div><div class="form-field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div><div class="form-field"><label for="website">Website</label><input id="website" name="website" type="url" autocomplete="url" placeholder="https://"></div><div class="form-field form-field--full"><label for="product-equipment-type">Product / Equipment Type</label><input id="product-equipment-type" name="product_equipment_type" type="text" placeholder="For example: mobile grooming unit or specialty service vehicle" required></div><div class="form-field form-field--full"><label for="component-system">Component or System</label><input id="component-system" name="component_system" type="text" placeholder="Identify the component, assembly, or system in scope" required></div><div class="form-field form-field--full"><label for="current-challenge">Current Challenge</label><textarea id="current-challenge" name="current_challenge" placeholder="Describe the supplier, prototype, production, quality, consolidation, or repeat-supply challenge." required></textarea></div><div class="form-field"><label for="development-stage">Development Stage</label><select id="development-stage" name="development_stage" required><option value="">Select a stage</option><option value="concept-requirements">Concept or requirements</option><option value="supplier-selection">Supplier selection</option><option value="prototype-development">Prototype development</option><option value="first-article-pilot">First article or pilot production</option><option value="repeat-production">Repeat production</option><option value="quality-supply-recovery">Quality or supply recovery</option></select></div><div class="form-field"><label for="timeline">Timeline</label><input id="timeline" name="timeline" type="text" placeholder="Target decision or delivery date" required></div><p class="form-note">External form submission is not connected yet. Until launch integration is complete, send project details to <a href="mailto:info@cra-eng.com">info@cra-eng.com</a>. Do not send confidential files until an appropriate confidentiality arrangement is in place.</p><button class="btn btn--primary" type="submit">Prepare Project Inquiry</button></form></div></div></section>
