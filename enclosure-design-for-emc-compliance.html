@@ -42,12 +42,34 @@ margin:30px 0;
   gtag('js', new Date());
   gtag('config', 'G-NTPP7BQ5KL');
 </script>
+  <link rel="canonical" href="https://www.cra-eng.com/enclosure-design-for-emc-compliance.html">
 </head>
 
 <body>
 
 <!-- HEADER -->
-<div id="header"></div>
+<div id="header"><header class="site-header" data-site-header>
+  <div class="site-header__inner container">
+    <a class="site-brand" href="/" aria-label="CRA-ENG home">
+      <img class="site-brand__logo" src="images/logo.png" alt="CRA-ENG">
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation" data-nav-toggle>
+      <span class="nav-toggle__line" aria-hidden="true"></span><span class="nav-toggle__line" aria-hidden="true"></span><span class="nav-toggle__line" aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation" data-site-nav>
+      <ul class="site-nav__list">
+        <li><a href="/" data-nav-link>Home</a></li>
+        <li><a href="/markets.html" data-nav-link>Markets</a></li>
+        <li><a href="/capabilities.html" data-nav-link>Capabilities</a></li>
+        <li><a href="/how-we-execute.html" data-nav-link>How We Execute</a></li>
+        <li><a href="/why-china-execution-partner.html" data-nav-link>Why China Execution Partner</a></li>
+        <li><a href="/case-studies.html" data-nav-link>Case Studies</a></li>
+        <li><a href="/about.html" data-nav-link>About</a></li>
+        <li class="site-nav__cta"><a class="btn btn--primary btn--small" href="/start-a-project.html" data-nav-link>Start a Project</a></li>
+      </ul>
+    </nav>
+  </div>
+</header></div>
 <script>
 fetch("header.html").then(res => res.text()).then(data => {
 document.getElementById("header").innerHTML = data;
@@ -166,7 +188,47 @@ By optimizing structure, materials, and grounding, companies can reduce redesign
 </section>
 
 <!-- FOOTER -->
-<div id="footer"></div>
+<div id="footer"><footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="footer-brand" href="/" aria-label="CRA-ENG home"><img src="images/CRA-footer.png" alt="CRA-ENG"></a>
+        <p>CRA-ENG supports specialty vehicle and mobile equipment companies with custom component and supplier execution in China.</p>
+        <p class="site-footer__note">We support the companies that build specialized mobile units. We do not build or sell finished vehicles.</p>
+      </div>
+      <div>
+        <h2 class="site-footer__heading">Markets</h2>
+        <ul class="site-footer__links">
+          <li><a href="/specialty-vehicle-components.html">Specialty Vehicle Components</a></li>
+          <li><a href="/mobile-equipment-components.html">Mobile Equipment Components</a></li>
+          <li><a href="/outdoor-off-grid-equipment-components.html">Outdoor &amp; Off-grid Equipment Components</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="site-footer__heading">Capabilities</h2>
+        <ul class="site-footer__links">
+          <li><a href="/capabilities.html">Capabilities</a></li>
+          <li><a href="/how-we-execute.html">How We Execute</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="site-footer__heading">Company</h2>
+        <ul class="site-footer__links">
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/nda-confidentiality.html">NDA &amp; Confidentiality</a></li>
+          <li><a href="/case-studies.html">Case Studies</a></li>
+          <li><a href="/start-a-project.html">Start a Project</a></li>
+        </ul>
+        <h2 class="site-footer__heading site-footer__heading--contact">Contact</h2>
+        <ul class="site-footer__links">
+          <li><a href="mailto:info@cra-eng.com">info@cra-eng.com</a></li>
+          <li>Shenzhen, China</li><li>NDA available upon request</li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom"><p>&copy; <span data-current-year>2026</span> CRA-ENG. All rights reserved.</p></div>
+  </div>
+</footer></div>
 <script>
 fetch("footer.html").then(res => res.text()).then(data => {
 document.getElementById("footer").innerHTML = data;
