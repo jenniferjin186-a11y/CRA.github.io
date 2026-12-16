@@ -1,4 +1,4 @@
-name: Auto Inject GA4 Tracking Code
+name: Auto SEO Fixes (GA4 + Canonical + Static Nav)
 
 on:
   push:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 jobs:
-  inject-ga4:
+  seo-fix:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -18,11 +18,12 @@ jobs:
         with:
           ref: main
 
-      - name: Inject GA4 code into all HTML pages
+      - name: Apply GA4 + SEO fixes to all HTML pages
         run: |
           python3 - <<'PYEOF'
-          import glob, io
+          import glob, io, os, re
 
+          SITE = "https://www.cra-eng.com/"
           GA_ID = "G-NTPP7BQ5KL"
           MARKER = "gtag/js?id=" + GA_ID
           SNIPPET = (
@@ -36,22 +37,85 @@ jobs:
               "</script>\n"
           )
 
-          changed = []
-          for path in sorted(glob.glob("*.html")):
-              with io.open(path, "r", encoding="utf-8") as f:
-                  text = f.read()
-              if MARKER in text:
-                  continue
-              if "</head>" not in text:
-                  continue
-              new = text.replace("</head>", SNIPPET + "</head>", 1)
-              with io.open(path, "w", encoding="utf-8", newline="") as f:
-                  f.write(new)
-              changed.append(path)
+          BLOG_TITLE = "Engineering Insights & Case Studies | CRA-ENG"
+          BLOG_DESC = "Practical engineering insights on hardware prototypes, EMC compliance, supplier qualification, and production readiness in China from CRA-ENG."
 
-          print("Injected GA4 into", len(changed), "page(s)")
-          for p in changed:
-              print("  -", p)
+          def load_frag(name):
+              if os.path.exists(name):
+                  return io.open(name, encoding="utf-8", errors="ignore").read().strip()
+              return None
+
+          HEADER = load_frag("header.html")
+          FOOTER = load_frag("footer.html")
+
+          def canonical_for(path):
+              return SITE if path == "index.html" else SITE + path
+
+          def shorten_title(t):
+              s = t.strip()
+              if len(s) <= 65:
+                  return s
+              m = re.search(r"\s*\(([^)]*)\)\s*$", s)
+              if m:
+                  cand = s[:m.start()].strip()
+                  if len(cand) >= 25:
+                      return cand
+              return s
+
+          def fix(text, path):
+              changes = []
+              # 1) GA4 (idempotent)
+              if MARKER not in text and "</head>" in text:
+                  text = text.replace("</head>", SNIPPET + "</head>", 1)
+                  changes.append("ga4")
+              # 2) canonical (idempotent)
+              if not re.search(r'rel=["\']canonical', text, re.I):
+                  tag = '<link rel="canonical" href="%s">' % canonical_for(path)
+                  if "</head>" in text:
+                      text = text.replace("</head>", "  " + tag + "\n</head>", 1)
+                      changes.append("canonical")
+              # 3) static header/footer nav (idempotent)
+              if HEADER and re.search(r'<div\s+id=["\']header["\']\s*>\s*</div>', text, re.I):
+                  text = re.sub(r'<div\s+id=["\']header["\']\s*>\s*</div>',
+                                '<div id="header">' + HEADER + '</div>', text, count=1, flags=re.I)
+                  changes.append("nav")
+              if FOOTER and re.search(r'<div\s+id=["\']footer["\']\s*>\s*</div>', text, re.I):
+                  text = re.sub(r'<div\s+id=["\']footer["\']\s*>\s*</div>',
+                                '<div id="footer">' + FOOTER + '</div>', text, count=1, flags=re.I)
+                  changes.append("footer")
+              # 4) blog metadata
+              if path == "blog.html":
+                  m = re.search(r'<title>.*?</title>', text, re.I | re.S)
+                  if m and len(re.sub(r'<[^>]*>', '', m.group(0)).strip()) < 25:
+                      text = text[:m.start()] + '<title>' + BLOG_TITLE + '</title>' + text[m.end():]
+                      changes.append("blog-title")
+                  if not re.search(r'name=["\']description', text, re.I):
+                      if "</head>" in text:
+                          text = text.replace("</head>", '  <meta name="description" content="%s">\n</head>' % BLOG_DESC, 1)
+                          changes.append("blog-desc")
+              # 5) shorten over-long titles ending in redundant parentheses
+              m = re.search(r'(<title>)(.*?)(</title>)', text, re.I | re.S)
+              if m:
+                  title = re.sub(r'<[^>]*>', '', m.group(2)).strip()
+                  short = shorten_title(title)
+                  if short != title:
+                      text = text[:m.start()] + m.group(1) + short + m.group(3) + text[m.end():]
+                      changes.append("title-short")
+              return text, changes
+
+          changed = {}
+          for path in sorted(glob.glob("*.html")):
+              if path in ("header.html", "footer.html", "404.html"):
+                  continue
+              t = io.open(path, encoding="utf-8", errors="ignore").read()
+              new, ch = fix(t, path)
+              if ch:
+                  changed[path] = ch
+                  io.open(path, "w", encoding="utf-8", newline="").write(new)
+
+          print("Applied fixes to", len(changed), "page(s)")
+          for p, ch in changed.items():
+              print("  -", p, "->", ",".join(ch))
           PYEOF
 
       - name: Commit and push changes
@@ -63,7 +127,7 @@ jobs:
             echo "No changes to commit"
             exit 0
           fi
-          git commit -m "auto: inject GA4 tracking code"
+          git commit -m "auto: SEO fixes (canonical, static nav, titles, GA4)"
           for i in 1 2 3; do
             if git pull --rebase origin main && git push origin main; then
               echo "Push succeeded on attempt $i"
