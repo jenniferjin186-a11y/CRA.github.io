@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Why Chinese Factories Say No to Small-Batch Custom Orders — And How to Get to Yes | CRA-ENG</title>
+
+<meta name="description" content="Chinese factories often reject custom orders under 1,000 units. Here are the five real reasons behind the no — and the practical workarounds that get small-batch custom parts made.">
+<meta name="keywords" content="small batch custom manufacturing China, low MOQ custom parts, custom components China, low volume manufacturing, specialty vehicle parts, supplier negotiation, China sourcing">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.cra-eng.com/small-batch-custom-orders-china.html">
+
+<meta property="og:title" content="Why Chinese Factories Say No to Small-Batch Custom Orders — And How to Get to Yes">
+<meta property="og:description" content="The real reasons factories reject small custom orders — and the workarounds that turn a no into a yes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.cra-eng.com/small-batch-custom-orders-china.html">
+<meta property="og:image" content="https://www.cra-eng.com/images/banner-blog.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/script.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why Chinese Factories Say No to Small-Batch Custom Orders — And How to Get to Yes",
+  "description": "The five real reasons Chinese factories reject small custom orders, and the practical workarounds that get low-volume custom parts made.",
+  "image": "https://www.cra-eng.com/images/banner-blog.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "CRA-ENG"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CRA-ENG",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.cra-eng.com/images/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.cra-eng.com/small-batch-custom-orders-china.html"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why do Chinese factories reject small custom orders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually because of economics, not capability. Line setup, engineering time, component minimums, low priority, and rework risk all cost the same whether you order 50 units or 5,000. A low quote spreads those costs over too few units, so the factory says no."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a typical minimum order quantity for custom parts in China?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many factories quote 1,000 units or more for a custom part. That number is a default, not a law. It reflects how the factory wants to allocate its line and engineering time, and it can often be worked around."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get a custom part made in a quantity of 50 to 500 units?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, when the project is scoped tightly, uses standard components where possible, and is placed with a partner structured to support engineering and sampling on small runs. The key is finding a factory whose model is built for it, not asking a volume factory to make an exception."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I reduce the cost of a small-batch custom order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tighten the specification so less engineering is needed, reuse standard parts wherever they meet the requirement, slot into an existing production run rather than a dedicated setup, and agree the test standard up front to avoid rework."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I make sure quality holds on a small run?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Agree a written specification and a documented test standard before sampling, then check the first article and production output against the same criteria the approved sample passed. A small volume does not have to mean lower standards."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+.blog-container{
+max-width:900px;
+margin:auto;
+padding:80px 20px;
+line-height:1.8;
+}
+.blog-container h2{
+margin-top:50px;
+}
+.blog-container h1{
+line-height:1.25;
+}
+.blog-container p{
+margin:18px 0;
+}
+.blog-image{
+width:100%;
+border-radius:10px;
+margin:30px 0;
+}
+.case-callout{
+border-left:4px solid var(--primary-color, #2b7a78);
+background:#f4f8f8;
+padding:18px 22px;
+border-radius:8px;
+margin:28px 0;
+}
+.case-callout p{
+margin:0;
+}
+.faq-item{
+border-bottom:1px solid #e2e8e8;
+padding:18px 0;
+}
+.faq-item h3{
+margin:0 0 8px;
+font-size:17px;
+}
+.faq-item p{
+margin:0;
+}
+.meta-line{
+color:#6b7a7a;
+font-size:14px;
+margin-top:-10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div id="header"></div>
+<script>
+fetch("/header.html").then(res => res.text()).then(data => {
+document.getElementById("header").innerHTML = data;
+});
+</script>
+
+<!-- HERO -->
+<section class="hero" style="background-image:url('/images/banner-blog.jpg')">
+<img src="/images/banner-blog.jpg"
+alt="Small-batch custom components for specialty vehicles manufactured in China"
+style="display:none;">
+<div class="hero-left">
+<h1>Why Chinese Factories Say No to Small-Batch Custom Orders — And How to Get to Yes</h1>
+<p>A low MOQ usually means the wrong partner, not a project that is too small. Here is what is really going on — and what to do about it.</p>
+</div>
+</section>
+
+<!-- BLOG CONTENT -->
+<section class="blog-container">
+
+<p class="meta-line">Sourcing · Low-volume manufacturing · Specialty vehicles</p>
+
+<p>
+If you build specialty vehicles or low-volume equipment, you have heard it more than once: "MOQ too low." You need a custom part in tens or hundreds of units, and the factory on the other end of the email does not want to know. It is easy to read that as a verdict on your project — that it is too small to be worth doing.
+</p>
+
+<p>
+It is not. Most of the time, a low MOQ is an economics answer, not a capability answer. The factory is not saying your part cannot be made. It is saying the price it can charge for your quantity will not cover the work it takes to say yes. Understand that difference, and the conversation changes completely.
+</p>
+
+<div class="case-callout">
+<p><strong>At a glance</strong> — Five reasons factories say no to small batches: line setup cost, no engineering budget, component minimums, low priority, and rework risk. Every one of them has a workaround. The goal is not to argue a factory into an exception; it is to find or shape a partner whose model makes a small run rational.</p>
+</div>
+
+<h2>1. "MOQ too low" is an economics answer, not a capability answer</h2>
+
+<p>
+A custom order carries fixed costs before a single unit is produced: setting up a line, writing or adapting a process, sourcing components, qualifying a sample, and dealing with whatever needs to be fixed after the first trial run. Those costs are broadly the same whether you order 50 units or 5,000. On a large order they are spread thin. On a small order they dominate the price.
+</p>
+
+<p>
+So when a factory quotes a 1,000-unit minimum, that number is rarely about what is technically possible. It is about what volume they need to make the job worth their time. Which means the number is negotiable — not by asking them to be generous, but by lowering the fixed cost of saying yes.
+</p>
+
+<h2>2. Reason one: line setup cost — share a line</h2>
+
+<p>
+A dedicated setup for a short run is expensive. The factory has to stop a productive line, change tooling and parameters, run your part, and then change everything back. For a few hundred units, that disruption costs more than the order earns.
+</p>
+
+<p>
+The workaround is to avoid a dedicated setup. Ask whether your part can slot into an existing run — a line already set up for a similar product, or a scheduled window when the line is changing over anyway. You may have to be flexible on timing, and perhaps on a minor detail of the part. In exchange, the setup cost stops being a reason to say no.
+</p>
+
+<h2>3. Reason two: no engineering budget — scope the spec tightly</h2>
+
+<p>
+Custom parts need engineering time: reviewing the requirement, choosing an approach, producing a sample, and revising it. Many factories build that cost into volume. At your quantity, there is no margin to absorb an open-ended specification with unclear requirements and likely revisions.
+</p>
+
+<p>
+The workaround is to make the job easy to say yes to. Tighten the specification before you send it: fixed inputs and outputs, clear physical constraints, defined connectors, and an agreed test condition. The less the factory has to guess, the less engineering time it needs to commit. A precise brief is one of the cheapest ways to improve a small-batch quote. The same discipline underpins our <a href="/hardware-development-process.html">hardware development process</a>.
+</p>
+
+<h2>4. Reason three: component minimums — use standard parts where possible</h2>
+
+<p>
+Sometimes the barrier is not the finished part but the pieces inside it. A single component with a high minimum order quantity can make a small run uneconomic, even when everything else is straightforward.
+</p>
+
+<p>
+The workaround is to be strict about where "custom" is actually needed. Use standard, readily available components everywhere they meet the requirement, and reserve custom engineering for the function that genuinely needs it. A part that is 80% standard and 20% custom is far easier to quote at low volume than a part that is custom all the way through.
+</p>
+
+<h2>5. Reason four: small orders get pushed to the back — choose a partner built for it</h2>
+
+<p>
+Large factories are organized around large customers. A small order does not just lose money on setup; it competes for attention with bigger jobs and loses. Even if someone agrees to take it, it can sit waiting for capacity.
+</p>
+
+<p>
+The workaround is not to plead with a volume factory. It is to look for a partner whose business model includes engineering, sampling, and small-batch production as a normal part of the workflow. Such partners exist — usually smaller, more flexible operations, or sourcing partners who manage a network of them. Asking the right factory is half the answer.
+</p>
+
+<h2>6. Reason five: rework risk — lock the spec and the test standard</h2>
+
+<p>
+On a small run, there is little room to absorb a mistake. If the part is wrong, the factory either reworks it at a loss or writes it off. That risk is priced into the refusal.
+</p>
+
+<p>
+The workaround is to remove ambiguity before production starts. Agree a written specification, approve a sample against a defined test, and hold production to that same standard. When both sides know exactly what "correct" means, the risk that drove the no largely disappears. This is the function of a good <a href="/how-we-execute.html">China execution partner</a> — turning a vague requirement into something a factory can confidently quote.
+</p>
+
+<h2>7. How to turn a no into a real yes</h2>
+
+<p>
+Put the five workarounds together and a clear sequence emerges:</p>
+
+<p>
+First, identify the actual reason behind the no — setup, engineering, components, priority, or risk. Ask directly; a good supplier will tell you. Second, reduce the fixed cost: tighten the spec, reuse standard parts, and be flexible on scheduling. Third, go to a partner whose model fits a small run rather than asking a volume factory to make an exception. Fourth, agree the test standard in writing before anything is sampled. Fifth, treat the first order as the start of a relationship, not a one-off — a supplier who sees a path to repeat work is far more willing to invest in the first batch.
+</p>
+
+<p>
+None of this is about talking a factory into charity. It is about presenting a small order in a form that makes business sense to the person on the other side.
+</p>
+
+<h2>8. Small volume does not mean low standards</h2>
+
+<p>
+One assumption is worth challenging outright: that a small batch deserves a lower level of engineering and testing. For a specialty vehicle, it is usually the opposite. A part that fails inside a vehicle costing hundreds of thousands of dollars does far more damage than the engineering that would have prevented it. A 50-unit run should be held to the same test discipline as a 5,000-unit run — same components, same build, same pass criteria as the approved sample.
+</p>
+
+<p>
+If a supplier wants to cut corners because the order is small, that is a signal about how they will behave when it matters. Low volume is a reason to be efficient, not a reason to be careless. You can see the kinds of platforms we support on our <a href="/mobile-grooming-vehicle-components.html">mobile grooming vehicle components</a> page.
+</p>
+
+<h2>9. How CRA-ENG supports small-batch custom programs</h2>
+
+<p>
+CRA-ENG works with specialty vehicle and mobile equipment companies that need custom components made in China but cannot meet the minimums the big factories want. We manage supplier selection, engineering communication, sampling, first articles, production quality, and consolidation — on your side of the supply chain, in your time zone, in plain English.
+</p>
+
+<p>
+Whether the problem is a converter that does not exist in a catalog, a part nobody wants to quote at 200 units, or a supplier who quoted a minimum you cannot meet, the approach is the same: understand the real constraint, shape the requirement so it can be made, prove it in testing, and hold that standard in production.
+</p>
+
+<h2>Frequently asked questions</h2>
+
+<div class="faq-item">
+<h3>Why do Chinese factories reject small custom orders?</h3>
+<p>Usually because of economics, not capability. Line setup, engineering time, component minimums, low priority, and rework risk cost roughly the same at 50 units as at 5,000. A low quote spreads those costs over too few units, so the factory says no.</p>
+</div>
+
+<div class="faq-item">
+<h3>What is a typical minimum order quantity for custom parts in China?</h3>
+<p>Many factories quote 1,000 units or more for a custom part. That number is a default, not a law. It reflects how the factory wants to allocate its line and engineering time, and it can often be worked around.</p>
+</div>
+
+<div class="faq-item">
+<h3>Can I get a custom part made in a quantity of 50 to 500 units?</h3>
+<p>Yes — when the spec is scoped tightly, standard parts are used wherever they meet the requirement, and the job goes to a partner structured to support engineering and sampling on small runs. The key is finding a factory whose model is built for it.</p>
+</div>
+
+<div class="faq-item">
+<h3>How do I reduce the cost of a small-batch custom order?</h3>
+<p>Tighten the specification, reuse standard components, slot into an existing production run instead of a dedicated setup, and agree the test standard up front to avoid rework. Each one removes part of the reason for the no.</p>
+</div>
+
+<div class="faq-item">
+<h3>How do I make sure quality holds on a small run?</h3>
+<p>Agree a written specification and a documented test standard before sampling, then check the first article and production output against the same criteria the approved sample passed. Small volume does not have to mean lower standards.</p>
+</div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<h2>Got a Small-Batch Part Nobody Will Quote?</h2>
+<p>Tell us what you need and in what quantity. We will work out the requirement, the sample, and a realistic path to production in China.</p>
+<a href="/start-a-project.html" class="btn primary">Discuss Your Project</a>
+</section>
+
+<!-- FOOTER -->
+<div id="footer"></div>
+<script>
+fetch("/footer.html").then(res => res.text()).then(data => {
+document.getElementById("footer").innerHTML = data;
+});
+</script>
+
+</body>
+</html>
